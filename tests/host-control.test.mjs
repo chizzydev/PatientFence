@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import net from 'node:net';import {once} from 'node:events';import {serveHostControl} from '../host-control.mjs';
+test('native fault control is host-only, authenticated, allowlisted and never echoes the key',async()=>{
+ const pipe='\\\\.\\pipe\\PF-R3-UNIT-'+process.pid+'-'+Date.now(),key='unit-only-control-key-not-a-production-secret-000000000';let calls=0;const server=serveHostControl({prepareRecovery:async()=>{calls++;return {fixture:true};},crashRecover:async()=>{calls++;return {fixture:true};}},pipe,key);await once(server,'listening');
+ const send=request=>new Promise((resolve,reject)=>{const c=net.connect(pipe);let text='';c.on('connect',()=>c.write(JSON.stringify(request)+'\n'));c.on('data',d=>text+=d);c.on('error',reject);c.on('end',()=>resolve({text,body:JSON.parse(text)}));});
+ try{assert.equal((await send({key:'wrong',operation:'crash-recover'})).body.ok,false);assert.equal(calls,0);assert.equal((await send({key,operation:'arbitrary-executable'})).body.ok,false);assert.equal(calls,0);const pass=await send({key,operation:'prepare-recovery'});assert.equal(pass.body.ok,true);assert.equal(calls,1);assert.equal(pass.text.includes(key),false);}finally{await new Promise(r=>server.close(r));}
+});

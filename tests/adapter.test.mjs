@@ -1,0 +1,19 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {project} from '../public/dist/adapter.js';import {identityRail,authoritySpine,truthStrip,proofContent} from '../public/dist/components.js';
+const stamp='2026-12-02T00:00:00Z';const caps={controlledClosedWindow:true,hamFeed:false,truthReceipt:false};
+const base=(gate='0',patient='NONE',session='0',events=[])=>({available:true,observedAt:stamp,status:{gate,patient,session,lockFree:true},events,capabilities:caps});
+const e=(type,extra={})=>({id:type,type,observedAt:stamp,source:'QNX_LEDGER',proofRefs:['isolated test fixture'],...extra});
+test('UNASSIGNED and unavailable do not infer patient from historical activations',()=>{
+ const history=[e('ACTIVATED',{patient:'MAYA',sessionId:'8589934593'})];assert.equal(project(base('0','NONE','0',history)).current,null);
+ assert.equal(project({...base('5','MAYA','8589934593'),available:false}).current,null);
+ assert.match(identityRail(project(base())),/No patient assigned/);assert.equal(project({...base(),available:false}).state,'FAULTED_FAIL_CLOSED');
+});
+test('active projects only a native ACTIVE gate and valid session',()=>{
+ const v=project(base('5','MAYA','8589934593'));assert.equal(v.current,'MAYA');assert.equal(v.state,'ACTIVE');
+ for(const bad of [base('5','NONE','0'),base('0','MAYA','42'),base('7','MAYA','42'),base('not-a-token')])assert.throws(()=>project(bad));
+});
+test('closed gate is no active patient even when native prior context is MAYA',()=>{const v=project(base('10','MAYA','8589934593',[e('REVOKED',{patient:'MAYA'})]));assert.equal(v.current,null);assert.equal(v.prior,'MAYA');assert.equal(v.state,'FENCE_CLOSED');assert.match(identityRail(v),/Neither patient can receive new bindings/);});
+test('refusal is never durable commit and preserves native error',()=>{const v=project(base('10','MAYA','8589934593',[e('REFUSED',{requestId:'185',source:'QNX_DEVCTL',code:23044})]));assert.equal(v.events[0].state,'REFUSED');assert.match(truthStrip(v),/refused/);assert.doesNotMatch(truthStrip(v),/>Committed</);assert.match(proofContent(v.events[0],v),/23044/);});
+test('Jordan current and late Maya owner coexist; color semantics follow outcome',()=>{const v=project(base('13','JORDAN','8589934594',[e('REVOKED',{patient:'MAYA'}),e('COMMITTED',{patient:'MAYA',late:true,requestId:'184'}),e('COMMITTED',{id:'j',patient:'JORDAN',requestId:'186'})]));assert.equal(v.current,'JORDAN');assert.equal(v.events[1].patient,'MAYA');assert.equal(v.events[1].state,'PRESERVED_PRIOR_AUTHORITY');assert.equal(v.events[2].state,'COMMITTED');assert.match(identityRail(v),/JORDAN REYES/i);assert.match(authoritySpine(v),/Stored under Maya/);assert.match(truthStrip(v),/Preserved/);});
+test('spine preserves supplied native order B/R/refused/A/commit',()=>{const events=[e('ADMITTED',{id:'b',patient:'MAYA'}),e('REVOKED',{id:'r',patient:'MAYA'}),e('REFUSED',{id:'x'}),e('ACTIVATED',{id:'a',patient:'JORDAN'}),e('COMMITTED',{id:'c',patient:'MAYA',late:true})];const v=project(base('13','JORDAN','8589934594',events));assert.deepEqual(v.events.map(x=>x.id),['b','r','x','a','c']);const html=authoritySpine(v);assert.ok(html.indexOf('data-event-id="r"')<html.indexOf('data-event-id="a"'));});
+test('proof rendering is pure, escapes external strings and does not change authority',()=>{const v=project(base('13','JORDAN','8589934594',[e('COMMITTED',{patient:'MAYA',late:true,proofRefs:['<script>bad()</script>']})]));const before=JSON.stringify(v);assert.match(proofContent(v.events[0],v),/&lt;script&gt;/);assert.equal(JSON.stringify(v),before);});
+test('process restored event cannot project patient restoration',()=>{const v=project(base('0','NONE','0',[e('PROCESS_RESTORED',{source:'QNX_HAM'})]));assert.equal(v.current,null);assert.equal(v.events[0].state,'PROCESS_RESTORED_AUTHORITY_UNASSIGNED');assert.equal(v.state,'UNASSIGNED');});

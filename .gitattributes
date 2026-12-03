@@ -1,0 +1,4 @@
+# Preserve the audited source bytes across Windows Git configurations.
+* -text
+*.png binary
+*.bin binary

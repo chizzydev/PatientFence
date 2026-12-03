@@ -1,0 +1,8 @@
+import net from 'node:net';import crypto from 'node:crypto';
+const same=(a,b)=>typeof a==='string'&&typeof b==='string'&&Buffer.byteLength(a)===Buffer.byteLength(b)&&crypto.timingSafeEqual(Buffer.from(a),Buffer.from(b));
+export function serveHostControl(native,pipe,key){
+ if(!native||!pipe||!key||key.length<48)return null;
+ const server=net.createServer(socket=>{let data='';socket.setTimeout(60000,()=>socket.destroy());socket.on('data',async c=>{data+=c;if(data.length>2048){socket.destroy();return;}if(!data.includes('\n'))return;socket.pause();try{const request=JSON.parse(data.trim());if(!same(request.key,key))throw Error('Authenticated host control required.');const commands={'demo-reset':()=>native.resetDemo(),'prepare-recovery':()=>native.prepareRecovery(),'crash-recover':()=>native.crashRecover()};if(!commands[request.operation])throw Error('Host operation is not allowlisted.');const result=await commands[request.operation]();socket.end(JSON.stringify({ok:true,result})+'\n');}catch(e){socket.end(JSON.stringify({ok:false,error:e.message})+'\n');}});});
+ server.listen(pipe);return server;
+}
+export function callHostControl(operation){return new Promise((resolve,reject)=>{const pipe=process.env.PF_HOST_PIPE,key=process.env.PF_HOST_CONTROL_KEY;if(!pipe||!key)return reject(Error('Authenticated host launcher required.'));const socket=net.connect(pipe);let text='';socket.setTimeout(60000,()=>{socket.destroy();reject(Error('Native host operation timed out.'));});socket.on('connect',()=>socket.write(JSON.stringify({key,operation})+'\n'));socket.on('data',c=>text+=c);socket.on('error',reject);socket.on('end',()=>{try{const r=JSON.parse(text);if(!r.ok)reject(Error(r.error));else resolve(r.result);}catch(e){reject(e);}});});}

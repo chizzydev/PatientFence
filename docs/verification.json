@@ -1,0 +1,213 @@
+{
+  "scope": "Selected product-focused verification of the clean public source; not the full historical research campaign. Fictional patients and synthetic readings.",
+  "tested_host": "Windows 11 x64 / PowerShell 7 / Node.js 24.13.0 / Python 3.12.10 / Chrome / VirtualBox 7.2.22",
+  "native_target": "QNX SDP 8.0 / QNX 8.0.0 x86_64 / qcc GCC 12.2.0 / official HAM GA8.0.2",
+  "frontend_build": "PASS",
+  "automated_unit_security_ux_tests": 31,
+  "interactive_launch_without_crash": "PASS",
+  "no_crash_verification": "PASS",
+  "controlled_recovery_verification": "PASS",
+  "native_accessibility_scans": 12,
+  "browser_only_unavailable_accessibility_scans": 3,
+  "accessibility_violations": 0,
+  "unexpected_browser_errors": 0,
+  "native_binaries": [
+    {
+      "file": "ha_inspect",
+      "sha256": "0B7F26542F5BBB32E48F69525438801D53199DFE08A88720A30A7717B2271CC9",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "ham_register",
+      "sha256": "DC2EBE09F03759F35668E83ED27F28CD282C6D97BA3BEE554DCCC2BEBFBF1860",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "pf5a_r2_admin",
+      "sha256": "1BD251B87267F35BC3C0F66AA3E8AE1A5EDB9D3C7532CEFB414A08549360A246",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "pf5a_r2_client",
+      "sha256": "6C2996705A0D752F89D139B000EA3DED17B54EDADD39D7CE676D3BB194EEE88C",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "pf5a_r2_operator",
+      "sha256": "33CB5C1A50B28A424B6B3F9652F8C1076B68820D6A78076077B0D960C2ED888F",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "pf5a_r3_server",
+      "sha256": "23D2BBD3FBEE596064EE472E37DAE6CAB0EA66F026CBA5EB7E9AF5C895B7D134",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "pf5a_r4_client",
+      "sha256": "C9E9B0B8D34AE85335FB25F94E6FA67DD99A66479C63D646D400747FC11669EB",
+      "matches_final_video_binary": true
+    },
+    {
+      "file": "sdk_probe",
+      "sha256": "D9DCF9B3FE07B3CBA0206BAA7718501B7947D49500A1E5238654EDC4DFD39975",
+      "matches_final_video_binary": true
+    }
+  ],
+  "runs": [
+    {
+      "mode": "ordinary_without_crash",
+      "result": "PASS",
+      "cutovers": [
+        {
+          "run": "RUN_A",
+          "demo_uuid": "fe8efc03-e6a6-4b41-b358-228188ff5f38",
+          "outcomes": [
+            {
+              "requestId": "10090",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "10091",
+              "patient": null,
+              "outcome": "REFUSED",
+              "code": 23044
+            },
+            {
+              "requestId": "10092",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "native_ledger_records": 12,
+          "ledger_sha256": "50277f265ffef5c8fc05e92207ade534cbd7b34ef80b9b46c34a7b1c06e0771f",
+          "independent_reconciliation": "PASS"
+        },
+        {
+          "run": "RUN_B",
+          "demo_uuid": "2a95a9f7-b837-4134-9ea0-59131ab03f94",
+          "outcomes": [
+            {
+              "requestId": "10096",
+              "patient": "MAYA",
+              "sessionId": "8589934595",
+              "acquisitionId": "8589939595",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "10097",
+              "patient": null,
+              "outcome": "REFUSED",
+              "code": 23044
+            },
+            {
+              "requestId": "10098",
+              "patient": "JORDAN",
+              "sessionId": "8589934596",
+              "acquisitionId": "8589939596",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "native_ledger_records": 22,
+          "ledger_sha256": "fc37d8613e20761edd0c63f4c2d0fa48fdd839582890dfa0236ee5e264b62eaa",
+          "independent_reconciliation": "PASS"
+        }
+      ],
+      "reset_preserved_every_prior_ledger_byte": true,
+      "distinct_run_identities": true,
+      "source_unchanged_during_native_checks": true,
+      "final_ledger_records": 22
+    },
+    {
+      "mode": "optional_controlled_recovery",
+      "result": "PASS",
+      "cutovers": [
+        {
+          "run": "RUN_A",
+          "demo_uuid": "45081d43-24ce-4811-8abe-218d0915c4f3",
+          "outcomes": [
+            {
+              "requestId": "12796",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "12797",
+              "patient": null,
+              "outcome": "REFUSED",
+              "code": 23044
+            },
+            {
+              "requestId": "12798",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "native_ledger_records": 12,
+          "ledger_sha256": "a4de01999938725dbfafc1576fe96f009905c3ebf4b45d57c9bf96f76587bacc",
+          "independent_reconciliation": "PASS"
+        },
+        {
+          "run": "RUN_B",
+          "demo_uuid": "e7b01127-8ac7-4128-9bdd-2ec755ac8e20",
+          "outcomes": [
+            {
+              "requestId": "12802",
+              "patient": "MAYA",
+              "sessionId": "8589934595",
+              "acquisitionId": "8589939595",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "12803",
+              "patient": null,
+              "outcome": "REFUSED",
+              "code": 23044
+            },
+            {
+              "requestId": "12804",
+              "patient": "JORDAN",
+              "sessionId": "8589934596",
+              "acquisitionId": "8589939596",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "native_ledger_records": 22,
+          "ledger_sha256": "1d53dc6e3d58d2b400b4aaba26cc77307268f4a76676824337402bfbe536553b",
+          "independent_reconciliation": "PASS"
+        }
+      ],
+      "reset_preserved_every_prior_ledger_byte": true,
+      "distinct_run_identities": true,
+      "source_unchanged_during_native_checks": true,
+      "final_ledger_records": 34
+    }
+  ],
+  "limits": [
+    "Controlled C1 interval intentionally held; no timing/MTTR guarantee.",
+    "Exactly one HAM restart in the optional recovery runtime; no unlimited rearm guarantee.",
+    "Host witness and isolated transport are trusted; no compromised-host resistance.",
+    "No medical certification or production clinical-safety guarantee.",
+    "Public summary omits private topology, paths, witness state and raw campaign evidence."
+  ],
+  "recovery": {
+    "restarts_observed": 1,
+    "patient_authority_after_restart": "UNASSIGNED",
+    "unassigned_work_refused": true,
+    "interrupted_outcome": "REACQUIRE_REQUIRED",
+    "reassignment": "NEW_AUTHENTICATED_MAYA_ASSIGNMENT",
+    "fresh_outcome": "COMMITTED",
+    "additional_outcomes": [
+      "COMMITTED"
+    ],
+    "independent_final_ledger_reconciliation": "PASS"
+  }
+}
