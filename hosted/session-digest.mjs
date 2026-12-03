@@ -1,0 +1,1 @@
+export const SESSION_SHA256='e73963b111bbfeb86dc0f8587ef0e16ff2bdf9f0dc641e522f87f878f687b697';

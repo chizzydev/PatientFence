@@ -1,0 +1,3346 @@
+{
+  "schemaVersion": 1,
+  "mode": "hosted-replay",
+  "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+  "runLabel": "PF-F5C-R4-3-SECURE-20261203-170543",
+  "title": "Verified QNX Session",
+  "notice": "This site replays a verified PatientFence session executed on real QNX 8. Railway does not run QNX.",
+  "videoUrl": "https://youtu.be/1XNr2DelVJO",
+  "sourceUrl": "https://github.com/chizzydev/PatientFence",
+  "ledger": {
+    "integrity": true,
+    "records": 24,
+    "epoch": 3,
+    "sha256": "b7d824cca05ce523df10fbe079434843472502f86ff2c32edab351a662da8c82"
+  },
+  "stages": [
+    {
+      "id": "initial",
+      "room": "authority",
+      "title": "No patient assigned",
+      "description": "Replay Maya’s recorded assignment.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:07:07.876Z",
+        "status": {
+          "gate": "0",
+          "patient": "NONE",
+          "session": "0",
+          "lockFree": true
+        },
+        "events": [],
+        "ledger": {
+          "integrity": true,
+          "records": 2,
+          "epoch": 2,
+          "sha256": "f4a830eaa21f24292f49dcbe4052a53fcf5d9867b6bfceab2108a459b4af17a1"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "maya-active",
+      "room": "authority",
+      "title": "Maya is active",
+      "description": "Maya’s patient authority was confirmed by QNX.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:07:20.680Z",
+        "status": {
+          "gate": "5",
+          "patient": "MAYA",
+          "session": "8589934593",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 3,
+          "epoch": 2,
+          "sha256": "26bfd9622442a78dec5df94547262a40c2fb49170bb3ccecfd7d7c792b40af6f"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "admitted",
+      "room": "authority",
+      "title": "A reading begins for Maya",
+      "description": "Reading 64677 was accepted before the patient boundary closed.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:07:33.803Z",
+        "status": {
+          "gate": "5",
+          "patient": "MAYA",
+          "session": "8589934593",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 4,
+          "epoch": 2,
+          "sha256": "5eb6dc05785eab5a1d1b6e4181cd1d98cab70c03d64fe532398b41a82240bd85"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "revoked",
+      "room": "authority",
+      "title": "Old admissions close",
+      "description": "Maya’s door to new work closed. Jordan was not active yet.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:07:44.996Z",
+        "status": {
+          "gate": "10",
+          "patient": "MAYA",
+          "session": "8589934593",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 4,
+          "epoch": 2,
+          "sha256": "5eb6dc05785eab5a1d1b6e4181cd1d98cab70c03d64fe532398b41a82240bd85"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "refused",
+      "room": "authority",
+      "title": "A transition reading is refused",
+      "description": "Reading 64678 received no patient authority. PatientFence refused it instead of guessing.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:07:56.710Z",
+        "status": {
+          "gate": "10",
+          "patient": "MAYA",
+          "session": "8589934593",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 4,
+          "epoch": 2,
+          "sha256": "5eb6dc05785eab5a1d1b6e4181cd1d98cab70c03d64fe532398b41a82240bd85"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "jordan-active",
+      "room": "authority",
+      "title": "Jordan becomes active",
+      "description": "QNX confirmed the new patient. Earlier work kept its original owner.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:08:10.128Z",
+        "status": {
+          "gate": "9",
+          "patient": "JORDAN",
+          "session": "8589934594",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 5,
+          "epoch": 2,
+          "sha256": "529d242e04a1e768e5d07623e42be645de08946951e428571343706e063504aa"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "late-preserved",
+      "room": "authority",
+      "title": "It arrives late. It is still Maya’s.",
+      "description": "Reading 64677 finished after Jordan became active. Its owner stayed Maya.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:08:21.474Z",
+        "status": {
+          "gate": "9",
+          "patient": "JORDAN",
+          "session": "8589934594",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 8,
+          "epoch": 2,
+          "sha256": "0efd56752fb13e97be2207f3656cfd64f1dd5f4acb42c8d7d7fdd185220a4e8e"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        }
+      }
+    },
+    {
+      "id": "cutover-reconciled",
+      "room": "authority",
+      "title": "Preserved. Refused. Committed.",
+      "description": "Reading 64679 committed under Jordan. Three outcomes, one patient boundary.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:08:34.359Z",
+        "status": {
+          "gate": "9",
+          "patient": "JORDAN",
+          "session": "8589934594",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 12,
+          "epoch": 2,
+          "sha256": "57d333f40c83724d9bb6af93ece9055146c5555cfd3f97b4386cc4873bba4e5e"
+        },
+        "recovery": null,
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": true
+        },
+        "receipt": {
+          "verified": true,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:08:34.359Z",
+          "currentAuthority": {
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "gate": "9",
+            "epoch": 2
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 12,
+            "epoch": 2,
+            "sha256": "57d333f40c83724d9bb6af93ece9055146c5555cfd3f97b4386cc4873bba4e5e",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          }
+        }
+      }
+    },
+    {
+      "id": "recovery-ready",
+      "room": "recovery",
+      "title": "Jordan is active before failure",
+      "description": "Committed truth was saved. Jordan’s reading 64680 was still in flight.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:08:56.948Z",
+        "status": {
+          "gate": "9",
+          "patient": "JORDAN",
+          "session": "8589934594",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:51.176Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 13,
+            "late": false,
+            "id": "recorded-event-9",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-9",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 13,
+          "epoch": 2,
+          "sha256": "ae3e949c3d58a82d911a197a29f1ba844c86e83a0324a0dbbb7f446f9f052240"
+        },
+        "recovery": {
+          "phase": "READY",
+          "primaryPid": "recorded-original",
+          "replacementPid": null,
+          "committed": [
+            {
+              "requestId": "64677",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "64679",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "inflight": {
+            "requestId": "64680",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "outcome": "IN_PROGRESS"
+          }
+        },
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": false
+        },
+        "receipt": {
+          "verified": false,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:08:56.948Z",
+          "currentAuthority": {
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "gate": "9",
+            "epoch": 2
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 13,
+            "epoch": 2,
+            "sha256": "ae3e949c3d58a82d911a197a29f1ba844c86e83a0324a0dbbb7f446f9f052240",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          },
+          "recovery": {
+            "phase": "READY",
+            "primaryPid": "recorded-original",
+            "replacementPid": null,
+            "committed": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ],
+            "inflight": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "interrupted": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "fresh": null,
+            "additional": []
+          }
+        }
+      }
+    },
+    {
+      "id": "process-restored-unassigned",
+      "room": "recovery",
+      "title": "The process came back. The patient did not.",
+      "description": "One controlled failure and one HAM restart were observed. Patient authority stayed UNASSIGNED.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:09:12.278Z",
+        "status": {
+          "gate": "0",
+          "patient": "NONE",
+          "session": "0",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:51.176Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 13,
+            "late": false,
+            "id": "recorded-event-9",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-9",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_LOST",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-10",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-10",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "HAM_RECOVERY_STARTED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-11",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-11",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "RECOVERED_WORK",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:06.554Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 14,
+            "late": false,
+            "id": "recorded-event-12",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-12",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_RESTORED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-13",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-13",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "AUTHORITY_UNASSIGNED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-14",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-14",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "requestId": "64682",
+            "code": 23045,
+            "id": "recorded-event-15",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-15",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 15,
+          "epoch": 3,
+          "sha256": "491a9428adb6193e04192d0581c4724d70fb0d0e333f76d784ab6f8195352225"
+        },
+        "recovery": {
+          "phase": "UNASSIGNED",
+          "restartCount": 1,
+          "conditionPruned": true,
+          "actionPruned": true,
+          "unassignedWorkRefused": true,
+          "primaryPid": "recorded-original",
+          "replacementPid": "recorded-replacement",
+          "committed": [
+            {
+              "requestId": "64677",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "64679",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "inflight": {
+            "requestId": "64680",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "outcome": "IN_PROGRESS"
+          }
+        },
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": true
+        },
+        "receipt": {
+          "verified": true,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:09:12.278Z",
+          "currentAuthority": {
+            "patient": "NONE",
+            "sessionId": "0",
+            "gate": "0",
+            "epoch": 3
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 15,
+            "epoch": 3,
+            "sha256": "491a9428adb6193e04192d0581c4724d70fb0d0e333f76d784ab6f8195352225",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          },
+          "recovery": {
+            "phase": "UNASSIGNED",
+            "restartCount": 1,
+            "conditionPruned": true,
+            "actionPruned": true,
+            "unassignedWorkRefused": true,
+            "primaryPid": "recorded-original",
+            "replacementPid": "recorded-replacement",
+            "committed": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ],
+            "inflight": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "interrupted": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "REACQUIRE_REQUIRED"
+            },
+            "fresh": null,
+            "additional": []
+          }
+        }
+      }
+    },
+    {
+      "id": "authenticated-new-assignment",
+      "room": "recovery",
+      "title": "Maya is a new assignment",
+      "description": "An authenticated registrar established Maya. No stale patient context was restored.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:09:29.279Z",
+        "status": {
+          "gate": "5",
+          "patient": "MAYA",
+          "session": "12884901889",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:51.176Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 13,
+            "late": false,
+            "id": "recorded-event-9",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-9",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_LOST",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-10",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-10",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "HAM_RECOVERY_STARTED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-11",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-11",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "RECOVERED_WORK",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:06.554Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 14,
+            "late": false,
+            "id": "recorded-event-12",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-12",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_RESTORED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-13",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-13",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "AUTHORITY_UNASSIGNED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-14",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-14",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "requestId": "64682",
+            "code": 23045,
+            "id": "recorded-event-15",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-15",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:22.913Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "sequence": 16,
+            "late": false,
+            "id": "recorded-event-16",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-16",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 16,
+          "epoch": 3,
+          "sha256": "99958ee19935d59c81f9f363029aa60621b1c6920e991ee0dcdf7ba8cd6fd111"
+        },
+        "recovery": {
+          "phase": "REASSIGNED",
+          "restartCount": 1,
+          "conditionPruned": true,
+          "actionPruned": true,
+          "unassignedWorkRefused": true,
+          "primaryPid": "recorded-original",
+          "replacementPid": "recorded-replacement",
+          "committed": [
+            {
+              "requestId": "64677",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "64679",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "inflight": {
+            "requestId": "64680",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "outcome": "IN_PROGRESS"
+          },
+          "reassignment": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "observedAt": "2026-12-03T16:09:23.174Z"
+          }
+        },
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": true
+        },
+        "receipt": {
+          "verified": true,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:09:29.279Z",
+          "currentAuthority": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "gate": "5",
+            "epoch": 3
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 16,
+            "epoch": 3,
+            "sha256": "99958ee19935d59c81f9f363029aa60621b1c6920e991ee0dcdf7ba8cd6fd111",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          },
+          "recovery": {
+            "phase": "REASSIGNED",
+            "restartCount": 1,
+            "conditionPruned": true,
+            "actionPruned": true,
+            "unassignedWorkRefused": true,
+            "primaryPid": "recorded-original",
+            "replacementPid": "recorded-replacement",
+            "committed": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ],
+            "inflight": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "reassignment": {
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "observedAt": "2026-12-03T16:09:23.174Z"
+            },
+            "interrupted": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "REACQUIRE_REQUIRED"
+            },
+            "fresh": null,
+            "additional": []
+          }
+        }
+      }
+    },
+    {
+      "id": "fresh-recovery-work",
+      "room": "recovery",
+      "title": "Fresh authority. Fresh work.",
+      "description": "New reading 64681 committed under the newly established Maya authority.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:09:43.235Z",
+        "status": {
+          "gate": "5",
+          "patient": "MAYA",
+          "session": "12884901889",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:51.176Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 13,
+            "late": false,
+            "id": "recorded-event-9",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-9",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_LOST",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-10",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-10",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "HAM_RECOVERY_STARTED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-11",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-11",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "RECOVERED_WORK",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:06.554Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 14,
+            "late": false,
+            "id": "recorded-event-12",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-12",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_RESTORED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-13",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-13",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "AUTHORITY_UNASSIGNED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-14",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-14",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "requestId": "64682",
+            "code": 23045,
+            "id": "recorded-event-15",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-15",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:22.913Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "sequence": 16,
+            "late": false,
+            "id": "recorded-event-16",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-16",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:37.022Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906889",
+            "requestId": "64681",
+            "sequence": 17,
+            "late": false,
+            "id": "recorded-event-17",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-17",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:37.022Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906889",
+            "requestId": "64681",
+            "sequence": 18,
+            "late": false,
+            "id": "recorded-event-18",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-18",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 20,
+          "epoch": 3,
+          "sha256": "3dd45fc9341279de4bbc1a3104255f025fba7bccc03acc03e816b00d192defb2"
+        },
+        "recovery": {
+          "phase": "RESUMED",
+          "restartCount": 1,
+          "conditionPruned": true,
+          "actionPruned": true,
+          "unassignedWorkRefused": true,
+          "primaryPid": "recorded-original",
+          "replacementPid": "recorded-replacement",
+          "committed": [
+            {
+              "requestId": "64677",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "64679",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "inflight": {
+            "requestId": "64680",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "outcome": "IN_PROGRESS"
+          },
+          "reassignment": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "observedAt": "2026-12-03T16:09:23.174Z"
+          }
+        },
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": true
+        },
+        "receipt": {
+          "verified": true,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:09:43.235Z",
+          "currentAuthority": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "gate": "5",
+            "epoch": 3
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 20,
+            "epoch": 3,
+            "sha256": "3dd45fc9341279de4bbc1a3104255f025fba7bccc03acc03e816b00d192defb2",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          },
+          "recovery": {
+            "phase": "RESUMED",
+            "restartCount": 1,
+            "conditionPruned": true,
+            "actionPruned": true,
+            "unassignedWorkRefused": true,
+            "primaryPid": "recorded-original",
+            "replacementPid": "recorded-replacement",
+            "committed": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ],
+            "inflight": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "reassignment": {
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "observedAt": "2026-12-03T16:09:23.174Z"
+            },
+            "interrupted": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "REACQUIRE_REQUIRED"
+            },
+            "fresh": {
+              "requestId": "64681",
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "acquisitionId": "12884906889",
+              "outcome": "COMMITTED"
+            },
+            "additional": []
+          }
+        }
+      }
+    },
+    {
+      "id": "continued-native-work",
+      "room": "recovery",
+      "title": "Work continues under Maya",
+      "description": "Another fresh reading, 64683, committed in the same recorded QNX run.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [
+            "64683"
+          ],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:09:55.717Z",
+        "status": {
+          "gate": "5",
+          "patient": "MAYA",
+          "session": "12884901889",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:51.176Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 13,
+            "late": false,
+            "id": "recorded-event-9",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-9",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_LOST",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-10",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-10",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "HAM_RECOVERY_STARTED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-11",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-11",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "RECOVERED_WORK",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:06.554Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 14,
+            "late": false,
+            "id": "recorded-event-12",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-12",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_RESTORED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-13",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-13",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "AUTHORITY_UNASSIGNED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-14",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-14",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "requestId": "64682",
+            "code": 23045,
+            "id": "recorded-event-15",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-15",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:22.913Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "sequence": 16,
+            "late": false,
+            "id": "recorded-event-16",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-16",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:37.022Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906889",
+            "requestId": "64681",
+            "sequence": 17,
+            "late": false,
+            "id": "recorded-event-17",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-17",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:37.022Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906889",
+            "requestId": "64681",
+            "sequence": 18,
+            "late": false,
+            "id": "recorded-event-18",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-18",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:50.965Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906890",
+            "requestId": "64683",
+            "sequence": 21,
+            "late": false,
+            "id": "recorded-event-19",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-19",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:50.965Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906890",
+            "requestId": "64683",
+            "sequence": 22,
+            "late": false,
+            "id": "recorded-event-20",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-20",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 24,
+          "epoch": 3,
+          "sha256": "b7d824cca05ce523df10fbe079434843472502f86ff2c32edab351a662da8c82"
+        },
+        "recovery": {
+          "phase": "RESUMED",
+          "restartCount": 1,
+          "conditionPruned": true,
+          "actionPruned": true,
+          "unassignedWorkRefused": true,
+          "primaryPid": "recorded-original",
+          "replacementPid": "recorded-replacement",
+          "committed": [
+            {
+              "requestId": "64677",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "64679",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "inflight": {
+            "requestId": "64680",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "outcome": "IN_PROGRESS"
+          },
+          "reassignment": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "observedAt": "2026-12-03T16:09:23.174Z"
+          }
+        },
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": true
+        },
+        "receipt": {
+          "verified": true,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:09:55.717Z",
+          "currentAuthority": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "gate": "5",
+            "epoch": 3
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 24,
+            "epoch": 3,
+            "sha256": "b7d824cca05ce523df10fbe079434843472502f86ff2c32edab351a662da8c82",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          },
+          "recovery": {
+            "phase": "RESUMED",
+            "restartCount": 1,
+            "conditionPruned": true,
+            "actionPruned": true,
+            "unassignedWorkRefused": true,
+            "primaryPid": "recorded-original",
+            "replacementPid": "recorded-replacement",
+            "committed": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ],
+            "inflight": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "reassignment": {
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "observedAt": "2026-12-03T16:09:23.174Z"
+            },
+            "interrupted": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "REACQUIRE_REQUIRED"
+            },
+            "fresh": {
+              "requestId": "64681",
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "acquisitionId": "12884906889",
+              "outcome": "COMMITTED"
+            },
+            "additional": [
+              {
+                "requestId": "64683",
+                "patient": "MAYA",
+                "sessionId": "12884901889",
+                "acquisitionId": "12884906890",
+                "outcome": "COMMITTED"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "truth-receipt",
+      "room": "receipt",
+      "title": "Clinical truth reconciled",
+      "description": "The final 24-record native ledger was independently reconciled. This is a replay of that result.",
+      "snapshot": {
+        "available": true,
+        "demo": {
+          "id": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "ordinal": 1,
+          "oldPatient": "MAYA",
+          "newPatient": "JORDAN",
+          "oldRequest": "64677",
+          "refusedRequest": "64678",
+          "freshRequest": "64679",
+          "interruptedRequest": "64680",
+          "reassignedRequest": "64681",
+          "unassignedRequest": "64682",
+          "additional": [
+            "64683"
+          ],
+          "startSequence": 3
+        },
+        "observedAt": "2026-12-03T16:10:03.941Z",
+        "status": {
+          "gate": "5",
+          "patient": "MAYA",
+          "session": "12884901889",
+          "lockFree": true
+        },
+        "events": [
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:15.909Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "sequence": 3,
+            "late": false,
+            "id": "recorded-event-1",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-1",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:07:28.968Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 4,
+            "late": false,
+            "id": "recorded-event-2",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-2",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REVOKED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:07:41.016Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "authorityVersion": "10",
+            "id": "recorded-event-3",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-3",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:07:51.355Z",
+            "requestId": "64678",
+            "authorityVersion": "10",
+            "code": 23044,
+            "id": "recorded-event-4",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-4",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:05.080Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "sequence": 5,
+            "late": false,
+            "id": "recorded-event-5",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-5",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:16.996Z",
+            "patient": "MAYA",
+            "sessionId": "8589934593",
+            "acquisitionId": "8589939593",
+            "requestId": "64677",
+            "sequence": 6,
+            "late": true,
+            "id": "recorded-event-6",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-6",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 9,
+            "late": false,
+            "id": "recorded-event-7",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-7",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:29.509Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939594",
+            "requestId": "64679",
+            "sequence": 10,
+            "late": false,
+            "id": "recorded-event-8",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-8",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:08:51.176Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 13,
+            "late": false,
+            "id": "recorded-event-9",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-9",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_LOST",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-10",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-10",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "HAM_RECOVERY_STARTED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:04.247Z",
+            "id": "recorded-event-11",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-11",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "RECOVERED_WORK",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:06.554Z",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "requestId": "64680",
+            "sequence": 14,
+            "late": false,
+            "id": "recorded-event-12",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-12",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "PROCESS_RESTORED",
+            "source": "QNX_HAM",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-13",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-13",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "AUTHORITY_UNASSIGNED",
+            "source": "QNX_GATE",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "id": "recorded-event-14",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-14",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "REFUSED",
+            "source": "QNX_DEVCTL",
+            "observedAt": "2026-12-03T16:09:06.901Z",
+            "requestId": "64682",
+            "code": 23045,
+            "id": "recorded-event-15",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-15",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ACTIVATED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:22.913Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "sequence": 16,
+            "late": false,
+            "id": "recorded-event-16",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-16",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:37.022Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906889",
+            "requestId": "64681",
+            "sequence": 17,
+            "late": false,
+            "id": "recorded-event-17",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-17",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:37.022Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906889",
+            "requestId": "64681",
+            "sequence": 18,
+            "late": false,
+            "id": "recorded-event-18",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-18",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "ADMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:50.965Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906890",
+            "requestId": "64683",
+            "sequence": 21,
+            "late": false,
+            "id": "recorded-event-19",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-19",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          },
+          {
+            "type": "COMMITTED",
+            "source": "QNX_LEDGER",
+            "observedAt": "2026-12-03T16:09:50.965Z",
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "acquisitionId": "12884906890",
+            "requestId": "64683",
+            "sequence": 22,
+            "late": false,
+            "id": "recorded-event-20",
+            "proofRefs": [
+              "Curated verified QNX session / recorded-event-20",
+              "Native execution video: https://youtu.be/1XNr2DelVJO"
+            ]
+          }
+        ],
+        "ledger": {
+          "integrity": true,
+          "records": 24,
+          "epoch": 3,
+          "sha256": "b7d824cca05ce523df10fbe079434843472502f86ff2c32edab351a662da8c82"
+        },
+        "recovery": {
+          "phase": "RESUMED",
+          "restartCount": 1,
+          "conditionPruned": true,
+          "actionPruned": true,
+          "unassignedWorkRefused": true,
+          "primaryPid": "recorded-original",
+          "replacementPid": "recorded-replacement",
+          "committed": [
+            {
+              "requestId": "64677",
+              "patient": "MAYA",
+              "sessionId": "8589934593",
+              "acquisitionId": "8589939593",
+              "outcome": "COMMITTED"
+            },
+            {
+              "requestId": "64679",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939594",
+              "outcome": "COMMITTED"
+            }
+          ],
+          "inflight": {
+            "requestId": "64680",
+            "patient": "JORDAN",
+            "sessionId": "8589934594",
+            "acquisitionId": "8589939595",
+            "outcome": "IN_PROGRESS"
+          },
+          "reassignment": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "observedAt": "2026-12-03T16:09:23.174Z"
+          }
+        },
+        "capabilities": {
+          "controlledClosedWindow": false,
+          "hamFeed": false,
+          "truthReceipt": true
+        },
+        "receipt": {
+          "verified": true,
+          "demoId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "observedAt": "2026-12-03T16:10:03.941Z",
+          "currentAuthority": {
+            "patient": "MAYA",
+            "sessionId": "12884901889",
+            "gate": "5",
+            "epoch": 3
+          },
+          "runtime": "PF-F5C-R4-3-SECURE-20261203-170543",
+          "sessionId": "8582b068-a0e0-435a-a661-0ae7424e6a69",
+          "context": "Recorded QNX execution; hosted interaction is read-only replay.",
+          "proofRefs": [
+            "Curated verified QNX session",
+            "Native execution video: https://youtu.be/1XNr2DelVJO"
+          ],
+          "limitations": [
+            "Interactive replay of a previously verified real-QNX session. Railway does not run QNX.",
+            "Fictional patients and synthetic readings. No medical certification or production-safety guarantee.",
+            "One scoped HAM restart. No unlimited-recovery or timing guarantee.",
+            "The transition interval was deliberately held for observation; host observation times are not native event timestamps."
+          ],
+          "cutover": {
+            "verified": true,
+            "observedAt": "2026-12-03T16:08:29.806Z",
+            "originalPatient": "MAYA",
+            "finalPatient": "JORDAN",
+            "boundary": "Native gate CLOSED observed between Maya admission and Jordan activation",
+            "proofRef": "Recorded native outcome / curated session",
+            "readings": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64678",
+                "patient": null,
+                "outcome": "REFUSED",
+                "code": 23044
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ]
+          },
+          "ledger": {
+            "integrity": true,
+            "records": 24,
+            "epoch": 3,
+            "sha256": "b7d824cca05ce523df10fbe079434843472502f86ff2c32edab351a662da8c82",
+            "independentSource": "Independent reconciliation performed during the recorded QNX run",
+            "proofRef": "Recorded native ledger digest"
+          },
+          "recovery": {
+            "phase": "RESUMED",
+            "restartCount": 1,
+            "conditionPruned": true,
+            "actionPruned": true,
+            "unassignedWorkRefused": true,
+            "primaryPid": "recorded-original",
+            "replacementPid": "recorded-replacement",
+            "committed": [
+              {
+                "requestId": "64677",
+                "patient": "MAYA",
+                "sessionId": "8589934593",
+                "acquisitionId": "8589939593",
+                "outcome": "COMMITTED"
+              },
+              {
+                "requestId": "64679",
+                "patient": "JORDAN",
+                "sessionId": "8589934594",
+                "acquisitionId": "8589939594",
+                "outcome": "COMMITTED"
+              }
+            ],
+            "inflight": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "IN_PROGRESS"
+            },
+            "reassignment": {
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "observedAt": "2026-12-03T16:09:23.174Z"
+            },
+            "interrupted": {
+              "requestId": "64680",
+              "patient": "JORDAN",
+              "sessionId": "8589934594",
+              "acquisitionId": "8589939595",
+              "outcome": "REACQUIRE_REQUIRED"
+            },
+            "fresh": {
+              "requestId": "64681",
+              "patient": "MAYA",
+              "sessionId": "12884901889",
+              "acquisitionId": "12884906889",
+              "outcome": "COMMITTED"
+            },
+            "additional": [
+              {
+                "requestId": "64683",
+                "patient": "MAYA",
+                "sessionId": "12884901889",
+                "acquisitionId": "12884906890",
+                "outcome": "COMMITTED"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -6,6 +6,17 @@
 
 Built for the **QNX Global Hackathon 2026 — Robotics & Medical** category.
 
+## Try PatientFence
+
+**Live interactive demo:** [Open PatientFence](https://patientfence-production.up.railway.app)
+
+**Interactive replay of a verified real-QNX session.** Railway hosts the replay, not QNX. Explore the recorded patient boundary, recovery and Truth Receipt without installing the native environment.
+
+**Native demo video:** https://youtu.be/1XNr2DelVJO
+
+See [hosted mode and deployment](docs/hosting.md) for the explicit native/replay boundary.
+
+
 ---
 
 ## The problem

@@ -34,3 +34,7 @@ playwright-report/
 PatientFence-PUBLIC-*.json
 PatientFence-PUBLIC-*.jsonl
 PatientFence-PUBLIC-*.txt
+
+# Local Railway linkage is not source.
+.railway/*
+!.railway/railway.ts

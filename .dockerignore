@@ -1,0 +1,12 @@
+.git
+node_modules
+.private
+native-image
+build
+public/dist
+*.zip
+*.webm
+*.mp4
+.env*
+.railway
+__pycache__
