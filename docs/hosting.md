@@ -33,7 +33,7 @@ The multi-stage Dockerfile builds with locked npm dependencies, then copies only
 
 Railway's dedicated PatientFence service uses Docker startup and an HTTP health check on `/healthz`. Current Railway configuration is versioned in `.railway/railway.ts`; `railway` is a pinned development-only IaC SDK, absent from the runtime container. Preview configuration with `railway config plan` before applying it. On Windows, ensure the installed native `railway.exe` directory is on PATH so the SDK can execute the CLI version check; a PowerShell-only shim is insufficient for that subprocess check. No secret values are stored in IaC. The project declares only this service and leaves service variables unmanaged.
 
-The production service follows the public repository's intended `main` branch after hosted acceptance. No database, queue, native VM, private-network bridge or authentication system is required for the replay. See the native reproduction documentation for real QNX execution. The native video remains https://youtu.be/1XNr2DelVJO.
+The production service follows the public repository's intended `main` branch after hosted acceptance. No database, queue, native VM, private-network bridge or authentication system is required for the replay. See the native reproduction documentation for real QNX execution. The native video remains https://youtu.be/joc9TKMxueM.
 
 ## Verification and limits
 
