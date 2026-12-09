@@ -40,3 +40,8 @@ html{font-size:16px}.masthead{height:82px;gap:28px}.masthead nav{display:flex;ga
 .identity-rail>.eyebrow{font-size:1rem;letter-spacing:1px}.node-mark,.refused .node-mark{font-size:1.25rem;min-width:54px}.recovery-dimensions .eyebrow{font-size:.9rem}
 
 @media(max-width:850px){.node-mark,.refused .node-mark{font-size:1rem}.evidence-cue{margin-left:3px}}
+
+/* Keep expanded clinical labels clear of the conceptual authority line. */
+.concept-reading{background:var(--canvas)}
+.thesis h1{overflow-wrap:break-word}
+@media(max-width:600px){.causal-track{grid-template-columns:repeat(2,minmax(0,1fr))}.truth-item{gap:12px}.truth-item>strong{white-space:nowrap;flex-shrink:0}}

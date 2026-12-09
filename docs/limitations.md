@@ -1,6 +1,6 @@
 # Scientific limits
 
-Controlled QNX 8 research prototype, fictional patients and synthetic readings. The invariant is demonstrated within tested scenarios. This is not medical certification, production clinical-safety validation, a device-patient association standard replacement, or a guarantee over every schedule, storage failure or hardware failure.
+Controlled QNX 8 research prototype, fictional patients and synthetic patient measurements. The invariant is demonstrated within tested scenarios. This is not medical certification, production clinical-safety validation, a device-patient association standard replacement, or a guarantee over every schedule, storage failure or hardware failure.
 
 The deliberate C1 transition interval is held open for observation. No response latency or recovery-time guarantee follows from edited video or host timestamps. The native receipt is a session observation, not continuous monitoring. One scoped HAM restart is tested per fresh runtime; no unlimited rearm or arbitrary-fault reliability claim. Restarting the process does not automatically restore the patient.
 

@@ -7,18 +7,18 @@ function next(v:ProductView):[string,string,string]{
  if(!v.available)return ['','Authority unavailable','No native authority is assumed. Reconnect the authenticated host session.'];
  if(v.recovery&&location.hash==='#recovery'){
   if(v.recovery.phase==='UNASSIGNED'&&v.state==='UNASSIGNED')return ['assign','Establish Maya authority','Maya is the operator’s new assignment. QNX registrar confirmation is required.'];
-  if(v.recovery.phase==='RESUMED'&&v.current==='MAYA')return ['recovery-more','Admit another Maya reading','Continue with new native-backed work under the confirmed patient authority.'];
-  if(v.recovery.phase==='REASSIGNED')return ['recovery-fresh','Admit a fresh Maya reading','Native registrar reassignment is confirmed. A new reading may now be admitted.'];
+  if(v.recovery.phase==='RESUMED'&&v.current==='MAYA')return ['recovery-more','Admit another Maya patient measurement','Continue with new native-backed work under the confirmed patient authority.'];
+  if(v.recovery.phase==='REASSIGNED')return ['recovery-fresh','Admit a fresh Maya patient measurement','Native registrar reassignment is confirmed. A new patient measurement may now be admitted.'];
   return ['',v.current?`${v.current==='MAYA'?'Maya':'Jordan'} authority active`:v.state==='UNASSIGNED'?'Patient authority unassigned':'Recovery evidence unverified','Process availability and patient authority remain separate.'];
  }
  if(v.recovery)return ['',v.current?`${v.current==='MAYA'?'Maya':'Jordan'} authority active`:'Patient authority unassigned','This cutover is a verified session record. Recovery observations are separate below.'];
  if(v.state==='UNASSIGNED')return ['assign','Assign Maya','Native registrar establishes the first patient authority.'];
  const admitted=v.events.some(e=>e.type==='ADMITTED'&&e.requestId===v.demo?.oldRequest),refused=v.events.some(e=>e.type==='REFUSED'&&e.requestId===v.demo?.refusedRequest),late=v.events.some(e=>e.type==='COMMITTED'&&e.requestId===v.demo?.oldRequest);
- if(v.state==='FENCE_CLOSED')return refused?['activate','Allow durable activation','Release the native proof gate. Activation still requires QNX confirmation.']:['refuse','Attempt transition-window reading','Try fresh admission while neither patient has authority.'];
- if(v.current==='MAYA'&&!admitted)return ['begin','Begin Maya reading','The native meter captures Maya authority before the boundary closes.'];
+ if(v.state==='FENCE_CLOSED')return refused?['activate','Allow durable activation','Release the native proof gate. Activation still requires QNX confirmation.']:['refuse','Attempt transition-window patient measurement','Try fresh admission while neither patient has authority.'];
+ if(v.current==='MAYA'&&!admitted)return ['begin','Begin Maya patient measurement','The native meter captures Maya authority before the boundary closes.'];
  if(v.current==='MAYA'&&admitted)return ['cutover','Revoke Maya authority','Request Jordan. Revocation closes old admissions before durability completes.'];
- if(v.current==='JORDAN'&&!late)return ['late','Complete Maya’s earlier reading','This work already owns Maya authority. It does not become Jordan’s.'];
- if(v.current==='JORDAN'&&!v.events.some(e=>e.type==='COMMITTED'&&e.requestId===v.demo?.freshRequest))return ['fresh','Create Jordan reading','New work may bind to Jordan only after native activation.'];
+ if(v.current==='JORDAN'&&!late)return ['late','Complete Maya’s earlier patient measurement','This work already owns Maya authority. It does not become Jordan’s.'];
+ if(v.current==='JORDAN'&&!v.events.some(e=>e.type==='COMMITTED'&&e.requestId===v.demo?.freshRequest))return ['fresh','Create Jordan patient measurement','New work may bind to Jordan only after native activation.'];
  return ['','Jordan authority active','Current patient and each work owner remain independently visible.'];
 }
 function renderConnection(v:ProductView){
@@ -31,8 +31,8 @@ function present(raw:NativeSnapshot){
  $('identity').innerHTML=identityRail(v);$('spine').innerHTML=authoritySpine(v);$('truth').innerHTML=truthStrip(v);$('recovery-view').innerHTML=recoveryRoom(v);$('receipt-view').innerHTML=truthReceipt(v);$('room').dataset.state=v.state.toLowerCase();
  renderConnection(v);
  $('moment-kicker').textContent=v.state==='FENCE_CLOSED'?'Native revocation observed / Fence closed':'Execution-time patient authority';
- $('moment-title').textContent=v.state==='FENCE_CLOSED'?'Between patients. No new bindings.':v.current==='JORDAN'&&v.events.some(e=>e.state==='PRESERVED_PRIOR_AUTHORITY')?`Jordan is current. Maya still owns reading ${v.demo?.oldRequest??'—'}.`:v.current?`${v.current==='MAYA'?'Maya':'Jordan'} has patient authority.`:v.available?'No patient assigned.':'No native connection. No authority assumed.';
- $('moment-detail').textContent=v.state==='FENCE_CLOSED'?'Old admissions are closed. Jordan cannot receive work until durable activation.':v.recovery?'The boundary below records the actual cutover in this session; the rail shows current native authority.':'The patient may change. A reading’s admitted owner does not.';
+ $('moment-title').textContent=v.state==='FENCE_CLOSED'?'Between patients. No new bindings.':v.current==='JORDAN'&&v.events.some(e=>e.state==='PRESERVED_PRIOR_AUTHORITY')?`Jordan is current. Maya still owns patient measurement ${v.demo?.oldRequest??'—'}.`:v.current?`${v.current==='MAYA'?'Maya':'Jordan'} has patient authority.`:v.available?'No patient assigned.':'No native connection. No authority assumed.';
+ $('moment-detail').textContent=v.state==='FENCE_CLOSED'?'Old admissions are closed. Jordan cannot receive work until durable activation.':v.recovery?'The boundary below records the actual cutover in this session; the rail shows current native authority.':'The patient may change. A patient measurement’s admitted owner does not.';
  $('primary-action').textContent=busy?'Sending native request':label;$<HTMLButtonElement>('primary-action').disabled=busy||!action;$('primary-action').dataset.action=action;$('action-context').textContent=context;
  $('provenance-detail').textContent=v.provenance?`${v.provenance.vmName}. Observed at ${v.observedAt} (host observation, not a native event timestamp). Current PID ${v.provenance.nativePid}; epoch ${v.provenance.epoch}. Raw proof: ${v.provenance.commandProofRef}.`:'No current native authority has been verified.';
  $('controlled-note').textContent=v.capabilities.controlledClosedWindow?'The pre-existing native C1 gate makes the revocation-to-activation interval observable. It is a controlled proof, not a normal clinical delay.':'No native closed-window evidence is available.';

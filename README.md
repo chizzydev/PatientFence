@@ -1,8 +1,8 @@
 # PatientFence
 
-## A reading may arrive late. It cannot change patients.
+## A patient measurement may arrive late. It cannot change patients.
 
-**PatientFence is a QNX 8 prototype that keeps medical work tied to the correct patient while that work is still running.**
+**PatientFence is a QNX 8 prototype that keeps patient measurements tied to the correct patient while that work is still running.**
 
 Built for the **QNX Global Hackathon 2026 — Robotics & Medical** category.
 
@@ -23,23 +23,23 @@ See [hosted mode and deployment](docs/hosting.md) for the explicit native/replay
 
 Imagine this:
 
-A device starts a reading for **Maya**.
+A device starts a patient measurement for **Maya**.
 
-Before that reading finishes, the clinician switches the device to **Jordan**.
+Before that patient measurement finishes, the clinician switches the device to **Jordan**.
 
-A few seconds later, Maya's reading finally arrives.
+A few seconds later, Maya's patient measurement finally arrives.
 
 Who owns it?
 
-If software simply looks at the patient who is selected **now**, Maya's late reading can be attached to Jordan.
+If software simply looks at the patient who is selected **now**, Maya's late patient measurement can be attached to Jordan.
 
-The reading itself may be correct.
+The patient measurement itself may be correct.
 
 The patient can still be wrong.
 
 PatientFence is built around one rule:
 
-> **No reading crosses the patient boundary.**
+> **No patient measurement crosses the patient boundary.**
 
 If work started for Maya, changing the current patient to Jordan does not rewrite that work.
 
@@ -53,10 +53,10 @@ In the core demonstration:
 
 | Event | PatientFence result |
 |---|---|
-| A reading starts while Maya is active | It stays tied to Maya |
-| A new reading arrives while the patient is changing | It is refused instead of guessed |
+| A patient measurement starts while Maya is active | It stays tied to Maya |
+| A new patient measurement arrives while the patient is changing | It is refused instead of guessed |
 | Jordan becomes active | Only after QNX confirms the change |
-| Maya's earlier reading finishes late | It still belongs to Maya |
+| Maya's earlier patient measurement finishes late | It still belongs to Maya |
 | Fresh work starts after Jordan is active | It belongs to Jordan |
 
 The result is simple:
@@ -67,7 +67,7 @@ Three different outcomes.
 
 One patient boundary.
 
-![PatientFence Authority Room showing the Maya-to-Jordan patient boundary and preserved, refused and committed readings.](assets/authority-boundary.png)
+![PatientFence Authority Room showing the Maya-to-Jordan patient boundary and preserved, refused and committed patient measurements.](assets/authority-boundary.png)
 
 ---
 
@@ -75,7 +75,7 @@ One patient boundary.
 
 **Demo video:** [Watch the PatientFence demonstration](https://youtu.be/1XNr2DelVJO)
 
-The demonstration uses fictional patients and synthetic readings.
+The demonstration uses fictional patients and synthetic patient measurements.
 
 It shows real QNX-backed behavior from the prototype, including a patient switch, late work, refusal during the switch, process failure, QNX recovery, and a new authorized patient assignment.
 
@@ -85,7 +85,7 @@ It shows real QNX-backed behavior from the prototype, including a patient switch
 
 ## The patient who is selected now is not automatically the owner of old work.
 
-PatientFence does not wait until a reading finishes and then ask:
+PatientFence does not wait until a patient measurement finishes and then ask:
 
 > "Which patient is currently selected?"
 
@@ -98,7 +98,7 @@ So this can happen:
 ```text
 Maya active
 
-        Reading starts for Maya
+        Patient measurement starts for Maya
                   |
                   v
 
@@ -107,7 +107,7 @@ Patient changes to Jordan
                   |
                   v
 
-        Maya's reading finishes late
+        Maya's patient measurement finishes late
                   |
                   v
 
@@ -116,7 +116,7 @@ Patient changes to Jordan
 
 The patient changed.
 
-The reading did not.
+The patient measurement did not.
 
 ---
 
@@ -230,7 +230,7 @@ QNX gives PatientFence the building blocks needed to make the patient boundary p
 |---|---|
 | **Native message passing** | Clinical work and authority operations travel through native QNX communication paths |
 | **Resource manager** | PatientFence exposes its authority through a native QNX service rather than a browser variable |
-| **QNX security policy** | Patient-changing operations are separated from ordinary reading traffic |
+| **QNX security policy** | Patient-changing operations are separated from ordinary patient measurement traffic |
 | **Separate control and data paths** | Changing the patient is isolated from normal work |
 | **QNX scheduling and synchronization** | Patient switches and concurrent work are ordered without silently changing ownership |
 | **QNX HAM** | The process can be restarted while patient authority remains deliberately unassigned |
@@ -286,7 +286,7 @@ The championship demonstration follows this story:
 
 PatientFence confirms that Maya is the current patient.
 
-### A reading begins for Maya
+### A patient measurement begins for Maya
 
 The native system accepts it while Maya is still active.
 
@@ -294,7 +294,7 @@ The native system accepts it while Maya is still active.
 
 PatientFence closes Maya's door to new work.
 
-### Another reading arrives during the switch
+### Another patient measurement arrives during the switch
 
 PatientFence refuses it.
 
@@ -304,11 +304,11 @@ It does not guess.
 
 Only after the native transition succeeds.
 
-### Maya's earlier reading finally finishes
+### Maya's earlier patient measurement finally finishes
 
 Jordan is now current.
 
-The reading still belongs to Maya.
+The patient measurement still belongs to Maya.
 
 ### Fresh work begins
 
@@ -367,7 +367,7 @@ The browser is not treated as proof by itself.
 
 The championship sequence was also tested repeatedly with fresh native identifiers.
 
-The second run did not depend on the reading numbers, process IDs, session IDs, or browser state from the first run.
+The second run did not depend on the patient measurement numbers, process IDs, session IDs, or browser state from the first run.
 
 The important thing stayed the same:
 
@@ -402,7 +402,7 @@ At a high level:
 │                             │
 │  ┌───────────────────────┐  │
 │  │ Data path             │  │
-│  │ readings / work       │  │
+│  │ patient-bound work   │  │
 │  └───────────────────────┘  │
 │                             │
 │  ┌───────────────────────┐  │
@@ -436,7 +436,7 @@ If native authority is unavailable, the product fails closed and says so.
 
 PatientFence separates normal clinical work from patient-changing authority.
 
-Ordinary reading traffic cannot simply promote itself into a patient-control operation.
+Ordinary patient measurement traffic cannot simply promote itself into a patient-control operation.
 
 The patient-changing path requires the approved control authority.
 
@@ -492,7 +492,7 @@ It is **not**:
 
 The patients shown in the demo are fictional.
 
-The readings are synthetic.
+The patient measurements are synthetic.
 
 The goal of the project is narrower and more specific:
 
@@ -552,7 +552,7 @@ npm test
 
 The supported host also needs Node.js 24, Python 3, Windows OpenSSH, installed Google Chrome, VirtualBox 7 with a working host-only DHCP adapter, and at least 8 GiB free disk space. The scripts do not install or update QNX packages. The tested host used Node.js 24.13.0, Python 3.12.10 and VirtualBox 7.2.22. `qnx806` is an example installation folder name, not an SDP product version.
 
-The ordinary demonstration does not crash the process. In the authenticated browser, enter the live session and use the buttons to assign Maya, begin her reading, revoke Maya authority, attempt the transition reading, allow durable activation, complete Maya’s earlier reading, and create Jordan’s reading. Inspect the Authority Room evidence points and Truth Receipt. Type `reset` in the host terminal to initialize a new demonstration while preserving its ledger. Type `close` to stop and clean up this disposable target.
+The ordinary demonstration does not crash the process. In the authenticated browser, enter the live session and use the buttons to assign Maya, begin her patient measurement, revoke Maya authority, attempt the transition patient measurement, allow durable activation, complete Maya’s earlier patient measurement, and create Jordan’s patient measurement. Inspect the Authority Room evidence points and Truth Receipt. Type `reset` in the host terminal to initialize a new demonstration while preserving its ledger. Type `close` to stop and clean up this disposable target.
 
 The optional controlled recovery experiment runs only after a complete cutover. In the host terminal, type `prepare`, inspect the real in-flight work in Recovery Room, then type `fail` to invoke the one-shot process crash. Inspect PROCESS RESTORED / PATIENT AUTHORITY UNASSIGNED. Use the browser to establish a new Maya assignment and admit fresh work. This crash path is explicit and is never required for the ordinary demonstration.
 
@@ -671,7 +671,7 @@ The important moments should feel serious because of what happened—not because
 
 If you remember only two things about PatientFence, remember these:
 
-> **A reading may arrive late. It cannot change patients.**
+> **A patient measurement may arrive late. It cannot change patients.**
 
 and:
 
@@ -691,7 +691,7 @@ See [`LICENSE`](./LICENSE).
 
 ## Final note
 
-PatientFence is a controlled QNX 8 prototype using fictional patients and synthetic readings.
+PatientFence is a controlled QNX 8 prototype using fictional patients and synthetic patient measurements.
 
 It does not claim medical certification.
 
@@ -699,4 +699,4 @@ It demonstrates a narrower idea:
 
 > **Patient identity can be treated as something the running system must enforce—not simply a label the application can change.**
 
-**No reading crosses the demonstrated patient boundary.**
+**No patient measurement crosses the demonstrated patient boundary.**
